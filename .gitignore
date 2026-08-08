@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+node_modules/
+.next/
+dist/
+*.egg-info/
+.venv/
+venv/
+data/*.json
+.last_hts_revision
+.claude/

@@ -1,0 +1,4238 @@
+[
+ {
+  "shipment_id": "ENT-2026-100067",
+  "filed": "2026-06-13",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Automotive Parts Valves",
+  "origin": "DE",
+  "transit": [
+   "BE"
+  ],
+  "declared_value_usd": 226214.22,
+  "weight_kg": 15152.9,
+  "volume_m3": 10.39,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100105",
+  "filed": "2026-06-27",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Dhaka Knitwear Collective Ltd",
+   "country": "BD",
+   "address": "871 Dhaka Industrial Zone, Dhaka",
+   "phone": "+74-310-555-2917",
+   "registered_agent": "Dhaka Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "T-Shirts Apparel Shirts",
+  "origin": "BD",
+  "transit": [
+   "MY"
+  ],
+  "declared_value_usd": 53273.53,
+  "weight_kg": 6316.3,
+  "volume_m3": 26.78,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100075",
+  "filed": "2026-07-17",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Officine Meccaniche Tarano SpA",
+   "country": "IT",
+   "address": "501 Brescia Industrial Zone, Brescia",
+   "phone": "+85-234-555-3185",
+   "registered_agent": "Brescia Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8479.89",
+  "description": "Machine Appliance Industrial",
+  "origin": "IT",
+  "transit": [
+   "ES",
+   "NL"
+  ],
+  "declared_value_usd": 98862.47,
+  "weight_kg": 8173.0,
+  "volume_m3": 10.5,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100017",
+  "filed": "2026-06-28",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Automotive Valves Parts",
+  "origin": "DE",
+  "transit": [
+   "NL",
+   "BE"
+  ],
+  "declared_value_usd": 68318.71,
+  "weight_kg": 5389.8,
+  "volume_m3": 3.84,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100070",
+  "filed": "2026-07-22",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Monterrey Autopartes SA de CV",
+   "country": "MX",
+   "address": "258 Monterrey Industrial Zone, Monterrey",
+   "phone": "+14-643-555-6538",
+   "registered_agent": "Monterrey Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Engine Automotive Parts",
+  "origin": "MX",
+  "transit": [],
+  "declared_value_usd": 99274.72,
+  "weight_kg": 7550.5,
+  "volume_m3": 5.09,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100131",
+  "filed": "2026-07-21",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Saigon Garment Export JSC",
+   "country": "VN",
+   "address": "107 Ho Chi Minh City Industrial Zone, Ho Chi Minh City",
+   "phone": "+85-720-555-1716",
+   "registered_agent": "Ho Chi Minh City Corporate Services"
+  },
+  "consignee": {
+   "name": "Crestline Trade Partners LLC",
+   "country": "US",
+   "address": "4410 Harbor Blvd Ste 220, Long Beach CA 90805",
+   "phone": "+1-562-555-0144",
+   "registered_agent": "Registered Agents of California Inc"
+  },
+  "hs_code": "6109.10",
+  "description": "Assorted Household Goods",
+  "origin": "VN",
+  "transit": [
+   "MY"
+  ],
+  "declared_value_usd": 39000.0,
+  "weight_kg": 5812.9,
+  "volume_m3": 22.59,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100100",
+  "filed": "2026-07-20",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Monterrey Autopartes SA de CV",
+   "country": "MX",
+   "address": "258 Monterrey Industrial Zone, Monterrey",
+   "phone": "+14-643-555-6538",
+   "registered_agent": "Monterrey Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Parts Pistons Engine",
+  "origin": "MX",
+  "transit": [],
+  "declared_value_usd": 189427.86,
+  "weight_kg": 12843.9,
+  "volume_m3": 8.72,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100001",
+  "filed": "2026-07-01",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Dhaka Knitwear Collective Ltd",
+   "country": "BD",
+   "address": "871 Dhaka Industrial Zone, Dhaka",
+   "phone": "+74-310-555-2917",
+   "registered_agent": "Dhaka Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Cotton Garments Shirts",
+  "origin": "BD",
+  "transit": [
+   "MY"
+  ],
+  "declared_value_usd": 46965.26,
+  "weight_kg": 5817.1,
+  "volume_m3": 24.86,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100054",
+  "filed": "2026-06-29",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Qingdao Ironworks Fabrication Co",
+   "country": "CN",
+   "address": "354 Qingdao Industrial Zone, Qingdao",
+   "phone": "+25-942-555-7111",
+   "registered_agent": "Qingdao Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "7326.90",
+  "description": "Iron Steel Fabricated",
+  "origin": "CN",
+  "transit": [
+   "SG"
+  ],
+  "declared_value_usd": 31352.67,
+  "weight_kg": 11520.0,
+  "volume_m3": 4.49,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100053",
+  "filed": "2026-07-21",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Monterrey Autopartes SA de CV",
+   "country": "MX",
+   "address": "258 Monterrey Industrial Zone, Monterrey",
+   "phone": "+14-643-555-6538",
+   "registered_agent": "Monterrey Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Valves Parts Automotive",
+  "origin": "MX",
+  "transit": [],
+  "declared_value_usd": 131633.71,
+  "weight_kg": 8378.5,
+  "volume_m3": 5.31,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100007",
+  "filed": "2026-07-15",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Monterrey Autopartes SA de CV",
+   "country": "MX",
+   "address": "258 Monterrey Industrial Zone, Monterrey",
+   "phone": "+14-643-555-6538",
+   "registered_agent": "Monterrey Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Pistons Valves Automotive",
+  "origin": "MX",
+  "transit": [],
+  "declared_value_usd": 157905.49,
+  "weight_kg": 11474.4,
+  "volume_m3": 7.38,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100119",
+  "filed": "2026-07-14",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Andes Verde Export SAC",
+   "country": "PE",
+   "address": "445 Lima Industrial Zone, Lima",
+   "phone": "+79-856-555-2727",
+   "registered_agent": "Lima Corporate Services"
+  },
+  "consignee": {
+   "name": "Harbor Coffee Roasters Inc",
+   "country": "US",
+   "address": "2717 Commerce Dr, Oakland CA",
+   "phone": "+1-643-555-7842",
+   "registered_agent": "Oakland Agents LLC"
+  },
+  "hs_code": "0901.11",
+  "description": "Arabica Beans Unroasted",
+  "origin": "PE",
+  "transit": [
+   "PA",
+   "DO"
+  ],
+  "declared_value_usd": 45441.43,
+  "weight_kg": 9912.8,
+  "volume_m3": 24.63,
+  "related_party": false,
+  "late_routing_change": true,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100138",
+  "filed": "2026-07-18",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Hanoi Woodcraft Furniture Co",
+   "country": "VN",
+   "address": "422 Hanoi Industrial Zone, Hanoi",
+   "phone": "+7-923-555-2228",
+   "registered_agent": "Hanoi Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Cotton Knitted Shirts",
+  "origin": "MY",
+  "transit": [
+   "VN",
+   "SG"
+  ],
+  "declared_value_usd": 119203.74,
+  "weight_kg": 12974.9,
+  "volume_m3": 49.99,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100009",
+  "filed": "2026-07-17",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Shenzhen Novapack Plastics Ltd",
+   "country": "CN",
+   "address": "238 Shenzhen Industrial Zone, Shenzhen",
+   "phone": "+72-513-555-1393",
+   "registered_agent": "Shenzhen Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "3926.90",
+  "description": "Fittings Housewares Plastic",
+  "origin": "CN",
+  "transit": [
+   "JP",
+   "SG"
+  ],
+  "declared_value_usd": 21947.89,
+  "weight_kg": 6113.7,
+  "volume_m3": 21.59,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100060",
+  "filed": "2026-06-26",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Saigon Garment Export JSC",
+   "country": "VN",
+   "address": "107 Ho Chi Minh City Industrial Zone, Ho Chi Minh City",
+   "phone": "+85-720-555-1716",
+   "registered_agent": "Ho Chi Minh City Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Cotton T-Shirts Shirts",
+  "origin": "VN",
+  "transit": [
+   "CN"
+  ],
+  "declared_value_usd": 97846.71,
+  "weight_kg": 11832.3,
+  "volume_m3": 44.82,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100052",
+  "filed": "2026-06-28",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Cafetales del Eje S.A.S.",
+   "country": "CO",
+   "address": "905 Medellin Industrial Zone, Medellin",
+   "phone": "+36-890-555-8070",
+   "registered_agent": "Medellin Corporate Services"
+  },
+  "consignee": {
+   "name": "Harbor Coffee Roasters Inc",
+   "country": "US",
+   "address": "2717 Commerce Dr, Oakland CA",
+   "phone": "+1-643-555-7842",
+   "registered_agent": "Oakland Agents LLC"
+  },
+  "hs_code": "0901.11",
+  "description": "Beans Coffee Arabica",
+  "origin": "CO",
+  "transit": [
+   "PA"
+  ],
+  "declared_value_usd": 62174.15,
+  "weight_kg": 16220.3,
+  "volume_m3": 25.43,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100064",
+  "filed": "2026-06-10",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Monterrey Autopartes SA de CV",
+   "country": "MX",
+   "address": "258 Monterrey Industrial Zone, Monterrey",
+   "phone": "+14-643-555-6538",
+   "registered_agent": "Monterrey Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Valves Engine Pistons",
+  "origin": "MX",
+  "transit": [],
+  "declared_value_usd": 171808.88,
+  "weight_kg": 14079.1,
+  "volume_m3": 9.72,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100041",
+  "filed": "2026-06-13",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Great Lakes Defense Supply LLC",
+   "country": "US",
+   "address": "8892 Commerce Dr, Erie PA",
+   "phone": "+1-212-555-9314",
+   "registered_agent": "Erie Agents LLC"
+  },
+  "hs_code": "9305.20",
+  "description": "Receivers Parts Barrels",
+  "origin": "DE",
+  "transit": [],
+  "declared_value_usd": 1135689.48,
+  "weight_kg": 10501.4,
+  "volume_m3": 5.83,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100079",
+  "filed": "2026-06-21",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Dhaka Knitwear Collective Ltd",
+   "country": "BD",
+   "address": "871 Dhaka Industrial Zone, Dhaka",
+   "phone": "+74-310-555-2917",
+   "registered_agent": "Dhaka Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Cotton Garments T-Shirts",
+  "origin": "BD",
+  "transit": [
+   "LK"
+  ],
+  "declared_value_usd": 105277.95,
+  "weight_kg": 14791.7,
+  "volume_m3": 63.24,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100094",
+  "filed": "2026-06-28",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Great Lakes Defense Supply LLC",
+   "country": "US",
+   "address": "8892 Commerce Dr, Erie PA",
+   "phone": "+1-212-555-9314",
+   "registered_agent": "Erie Agents LLC"
+  },
+  "hs_code": "9305.20",
+  "description": "Shotgun Rifle Parts",
+  "origin": "DE",
+  "transit": [
+   "BE"
+  ],
+  "declared_value_usd": 273306.59,
+  "weight_kg": 2898.8,
+  "volume_m3": 1.61,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100076",
+  "filed": "2026-06-14",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Monterrey Autopartes SA de CV",
+   "country": "MX",
+   "address": "258 Monterrey Industrial Zone, Monterrey",
+   "phone": "+14-643-555-6538",
+   "registered_agent": "Monterrey Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Engine Automotive Pistons",
+  "origin": "MX",
+  "transit": [],
+  "declared_value_usd": 219942.02,
+  "weight_kg": 15313.2,
+  "volume_m3": 10.38,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100092",
+  "filed": "2026-07-16",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Officine Meccaniche Tarano SpA",
+   "country": "IT",
+   "address": "501 Brescia Industrial Zone, Brescia",
+   "phone": "+85-234-555-3185",
+   "registered_agent": "Brescia Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8479.89",
+  "description": "Industrial Appliance Machine",
+  "origin": "IT",
+  "transit": [],
+  "declared_value_usd": 218661.99,
+  "weight_kg": 18694.7,
+  "volume_m3": 23.38,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100123",
+  "filed": "2026-07-01",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Frutas del Istmo S.A.",
+   "country": "GT",
+   "address": "835 Guatemala City Industrial Zone, Guatemala City",
+   "phone": "+21-927-555-2998",
+   "registered_agent": "Guatemala City Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Plantains Bananas Fruit",
+  "origin": "GT",
+  "transit": [
+   "DO",
+   "BE"
+  ],
+  "declared_value_usd": 8982.19,
+  "weight_kg": 9011.1,
+  "volume_m3": 58.69,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100110",
+  "filed": "2026-06-20",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Frutas del Istmo S.A.",
+   "country": "GT",
+   "address": "835 Guatemala City Industrial Zone, Guatemala City",
+   "phone": "+21-927-555-2998",
+   "registered_agent": "Guatemala City Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Bananas Fresh Plantains",
+  "origin": "GT",
+  "transit": [],
+  "declared_value_usd": 9938.79,
+  "weight_kg": 10046.3,
+  "volume_m3": 33.5,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100058",
+  "filed": "2026-06-10",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Automotive Parts Pistons",
+  "origin": "DE",
+  "transit": [
+   "BE"
+  ],
+  "declared_value_usd": 111485.9,
+  "weight_kg": 8655.7,
+  "volume_m3": 5.54,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100125",
+  "filed": "2026-06-11",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Cafetales del Eje S.A.S.",
+   "country": "CO",
+   "address": "905 Medellin Industrial Zone, Medellin",
+   "phone": "+36-890-555-8070",
+   "registered_agent": "Medellin Corporate Services"
+  },
+  "consignee": {
+   "name": "Harbor Coffee Roasters Inc",
+   "country": "US",
+   "address": "2717 Commerce Dr, Oakland CA",
+   "phone": "+1-643-555-7842",
+   "registered_agent": "Oakland Agents LLC"
+  },
+  "hs_code": "0901.11",
+  "description": "Beans Coffee Arabica",
+  "origin": "CO",
+  "transit": [
+   "VE",
+   "NL"
+  ],
+  "declared_value_usd": 81351.07,
+  "weight_kg": 12797.3,
+  "volume_m3": 35.73,
+  "related_party": false,
+  "late_routing_change": true,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100066",
+  "filed": "2026-07-15",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Officine Meccaniche Tarano SpA",
+   "country": "IT",
+   "address": "501 Brescia Industrial Zone, Brescia",
+   "phone": "+85-234-555-3185",
+   "registered_agent": "Brescia Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8479.89",
+  "description": "Mechanical Industrial Machinery",
+  "origin": "IT",
+  "transit": [
+   "NL"
+  ],
+  "declared_value_usd": 167289.23,
+  "weight_kg": 14441.0,
+  "volume_m3": 17.16,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100061",
+  "filed": "2026-06-27",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Bananera Costa Dorada S.A.",
+   "country": "EC",
+   "address": "563 Guayaquil Industrial Zone, Guayaquil",
+   "phone": "+3-900-555-6371",
+   "registered_agent": "Guayaquil Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Plantains Bananas Fruit",
+  "origin": "EC",
+  "transit": [
+   "PA"
+  ],
+  "declared_value_usd": 9197.04,
+  "weight_kg": 11663.7,
+  "volume_m3": 41.67,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100038",
+  "filed": "2026-07-07",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Saigon Garment Export JSC",
+   "country": "VN",
+   "address": "107 Ho Chi Minh City Industrial Zone, Ho Chi Minh City",
+   "phone": "+85-720-555-1716",
+   "registered_agent": "Ho Chi Minh City Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Apparel Garments Knitted",
+  "origin": "VN",
+  "transit": [
+   "SG"
+  ],
+  "declared_value_usd": 85856.68,
+  "weight_kg": 11909.3,
+  "volume_m3": 44.98,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100044",
+  "filed": "2026-07-06",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Frutas del Istmo S.A.",
+   "country": "GT",
+   "address": "835 Guatemala City Industrial Zone, Guatemala City",
+   "phone": "+21-927-555-2998",
+   "registered_agent": "Guatemala City Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Bananas Plantains Fresh",
+  "origin": "GT",
+  "transit": [],
+  "declared_value_usd": 14846.7,
+  "weight_kg": 18031.7,
+  "volume_m3": 66.83,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100098",
+  "filed": "2026-06-19",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Dhaka Knitwear Collective Ltd",
+   "country": "BD",
+   "address": "871 Dhaka Industrial Zone, Dhaka",
+   "phone": "+74-310-555-2917",
+   "registered_agent": "Dhaka Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Garments Cotton Apparel",
+  "origin": "BD",
+  "transit": [],
+  "declared_value_usd": 75391.25,
+  "weight_kg": 8886.7,
+  "volume_m3": 35.45,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100093",
+  "filed": "2026-06-15",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Frutas del Istmo S.A.",
+   "country": "GT",
+   "address": "835 Guatemala City Industrial Zone, Guatemala City",
+   "phone": "+21-927-555-2998",
+   "registered_agent": "Guatemala City Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Plantains Bananas Fresh",
+  "origin": "GT",
+  "transit": [],
+  "declared_value_usd": 3774.68,
+  "weight_kg": 3673.4,
+  "volume_m3": 12.37,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100139",
+  "filed": "2026-07-03",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Monterrey Autopartes SA de CV",
+   "country": "MX",
+   "address": "258 Monterrey Industrial Zone, Monterrey",
+   "phone": "+14-643-555-6538",
+   "registered_agent": "Monterrey Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Parts Valves Pistons",
+  "origin": "MX",
+  "transit": [],
+  "declared_value_usd": 47040.0,
+  "weight_kg": 8000.0,
+  "volume_m3": 5.4,
+  "related_party": true,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100086",
+  "filed": "2026-07-04",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Hangzhou Brightline Ceramics Co Ltd",
+   "country": "CN",
+   "address": "856 Hangzhou Industrial Zone, Hangzhou",
+   "phone": "+71-222-555-7179",
+   "registered_agent": "Hangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Pacific Home Surfaces Inc",
+   "country": "US",
+   "address": "6707 Commerce Dr, Anaheim CA",
+   "phone": "+1-871-555-1475",
+   "registered_agent": "Anaheim Agents LLC"
+  },
+  "hs_code": "6907.21",
+  "description": "Tiles Tile Ceramic",
+  "origin": "CN",
+  "transit": [],
+  "declared_value_usd": 6521.64,
+  "weight_kg": 6308.7,
+  "volume_m3": 3.0,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100115",
+  "filed": "2026-07-20",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Frutas del Istmo S.A.",
+   "country": "GT",
+   "address": "835 Guatemala City Industrial Zone, Guatemala City",
+   "phone": "+21-927-555-2998",
+   "registered_agent": "Guatemala City Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Plantains Fresh Fruit",
+  "origin": "GT",
+  "transit": [],
+  "declared_value_usd": 19185.86,
+  "weight_kg": 19500.5,
+  "volume_m3": 68.54,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100088",
+  "filed": "2026-07-07",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Guangzhou Playtime Toys Mfg",
+   "country": "CN",
+   "address": "445 Guangzhou Industrial Zone, Guangzhou",
+   "phone": "+36-757-555-3513",
+   "registered_agent": "Guangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "9503.00",
+  "description": "Models Toys Games",
+  "origin": "CN",
+  "transit": [],
+  "declared_value_usd": 119725.51,
+  "weight_kg": 19149.6,
+  "volume_m3": 119.93,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100116",
+  "filed": "2026-07-04",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Officine Meccaniche Tarano SpA",
+   "country": "IT",
+   "address": "501 Brescia Industrial Zone, Brescia",
+   "phone": "+85-234-555-3185",
+   "registered_agent": "Brescia Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8479.89",
+  "description": "Industrial Machine Machinery",
+  "origin": "IT",
+  "transit": [
+   "ES",
+   "NL"
+  ],
+  "declared_value_usd": 118743.6,
+  "weight_kg": 8987.9,
+  "volume_m3": 11.23,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100056",
+  "filed": "2026-07-23",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Shenzhen Novapack Plastics Ltd",
+   "country": "CN",
+   "address": "238 Shenzhen Industrial Zone, Shenzhen",
+   "phone": "+72-513-555-1393",
+   "registered_agent": "Shenzhen Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "3926.90",
+  "description": "Articles Housewares Containers",
+  "origin": "CN",
+  "transit": [
+   "KR"
+  ],
+  "declared_value_usd": 91306.06,
+  "weight_kg": 20121.3,
+  "volume_m3": 65.28,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100106",
+  "filed": "2026-06-13",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Qingdao Ironworks Fabrication Co",
+   "country": "CN",
+   "address": "354 Qingdao Industrial Zone, Qingdao",
+   "phone": "+25-942-555-7111",
+   "registered_agent": "Qingdao Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "7326.90",
+  "description": "Steel Machined Iron",
+  "origin": "CN",
+  "transit": [
+   "SG",
+   "TW"
+  ],
+  "declared_value_usd": 12828.64,
+  "weight_kg": 3956.7,
+  "volume_m3": 1.55,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100014",
+  "filed": "2026-07-18",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Frutas del Istmo S.A.",
+   "country": "GT",
+   "address": "835 Guatemala City Industrial Zone, Guatemala City",
+   "phone": "+21-927-555-2998",
+   "registered_agent": "Guatemala City Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Bananas Fresh Plantains",
+  "origin": "GT",
+  "transit": [],
+  "declared_value_usd": 18837.72,
+  "weight_kg": 20845.3,
+  "volume_m3": 72.67,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100028",
+  "filed": "2026-06-17",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Cafetales del Eje S.A.S.",
+   "country": "CO",
+   "address": "905 Medellin Industrial Zone, Medellin",
+   "phone": "+36-890-555-8070",
+   "registered_agent": "Medellin Corporate Services"
+  },
+  "consignee": {
+   "name": "Harbor Coffee Roasters Inc",
+   "country": "US",
+   "address": "2717 Commerce Dr, Oakland CA",
+   "phone": "+1-643-555-7842",
+   "registered_agent": "Oakland Agents LLC"
+  },
+  "hs_code": "0901.11",
+  "description": "Beans Green Coffee",
+  "origin": "CO",
+  "transit": [
+   "PA"
+  ],
+  "declared_value_usd": 17226.89,
+  "weight_kg": 4715.7,
+  "volume_m3": 7.58,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100128",
+  "filed": "2026-07-16",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Anadolu Metal Sanayi A.S.",
+   "country": "TR",
+   "address": "448 Konya Industrial Zone, Konya",
+   "phone": "+82-919-555-1838",
+   "registered_agent": "Konya Corporate Services"
+  },
+  "consignee": {
+   "name": "Velo City Electronics LLC",
+   "country": "US",
+   "address": "500 Commerce Dr, Austin TX",
+   "phone": "+1-256-555-8859",
+   "registered_agent": "Austin Agents LLC"
+  },
+  "hs_code": "7326.90",
+  "description": "Machined Steel Brackets",
+  "origin": "TR",
+  "transit": [
+   "IT"
+  ],
+  "declared_value_usd": 29758.13,
+  "weight_kg": 5200.0,
+  "volume_m3": 2.0,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "industrial tooling"
+ },
+ {
+  "shipment_id": "ENT-2026-100047",
+  "filed": "2026-07-18",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Frutas del Istmo S.A.",
+   "country": "GT",
+   "address": "835 Guatemala City Industrial Zone, Guatemala City",
+   "phone": "+21-927-555-2998",
+   "registered_agent": "Guatemala City Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Fruit Fresh Bananas",
+  "origin": "GT",
+  "transit": [
+   "MX"
+  ],
+  "declared_value_usd": 7514.12,
+  "weight_kg": 7770.4,
+  "volume_m3": 25.92,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100080",
+  "filed": "2026-06-12",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Officine Meccaniche Tarano SpA",
+   "country": "IT",
+   "address": "501 Brescia Industrial Zone, Brescia",
+   "phone": "+85-234-555-3185",
+   "registered_agent": "Brescia Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8479.89",
+  "description": "Mechanical Appliance Machinery",
+  "origin": "IT",
+  "transit": [
+   "ES"
+  ],
+  "declared_value_usd": 194512.05,
+  "weight_kg": 16153.8,
+  "volume_m3": 18.97,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100002",
+  "filed": "2026-07-21",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Cafetales del Eje S.A.S.",
+   "country": "CO",
+   "address": "905 Medellin Industrial Zone, Medellin",
+   "phone": "+36-890-555-8070",
+   "registered_agent": "Medellin Corporate Services"
+  },
+  "consignee": {
+   "name": "Harbor Coffee Roasters Inc",
+   "country": "US",
+   "address": "2717 Commerce Dr, Oakland CA",
+   "phone": "+1-643-555-7842",
+   "registered_agent": "Oakland Agents LLC"
+  },
+  "hs_code": "0901.11",
+  "description": "Coffee Green Unroasted",
+  "origin": "CO",
+  "transit": [],
+  "declared_value_usd": 20777.92,
+  "weight_kg": 5685.0,
+  "volume_m3": 8.79,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100032",
+  "filed": "2026-06-19",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Guangzhou Playtime Toys Mfg",
+   "country": "CN",
+   "address": "445 Guangzhou Industrial Zone, Guangzhou",
+   "phone": "+36-757-555-3513",
+   "registered_agent": "Guangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "9503.00",
+  "description": "Puzzles Dolls Models",
+  "origin": "CN",
+  "transit": [
+   "TW"
+  ],
+  "declared_value_usd": 31345.23,
+  "weight_kg": 5621.7,
+  "volume_m3": 37.41,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100114",
+  "filed": "2026-07-06",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Bananera Costa Dorada S.A.",
+   "country": "EC",
+   "address": "563 Guayaquil Industrial Zone, Guayaquil",
+   "phone": "+3-900-555-6371",
+   "registered_agent": "Guayaquil Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Plantains Fruit Bananas",
+  "origin": "EC",
+  "transit": [
+   "PA"
+  ],
+  "declared_value_usd": 14191.24,
+  "weight_kg": 16803.0,
+  "volume_m3": 64.08,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100024",
+  "filed": "2026-06-22",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Guangzhou Playtime Toys Mfg",
+   "country": "CN",
+   "address": "445 Guangzhou Industrial Zone, Guangzhou",
+   "phone": "+36-757-555-3513",
+   "registered_agent": "Guangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "9503.00",
+  "description": "Games Puzzles Dolls",
+  "origin": "CN",
+  "transit": [
+   "SG"
+  ],
+  "declared_value_usd": 33841.39,
+  "weight_kg": 4792.8,
+  "volume_m3": 28.44,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100087",
+  "filed": "2026-06-13",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Hangzhou Brightline Ceramics Co Ltd",
+   "country": "CN",
+   "address": "856 Hangzhou Industrial Zone, Hangzhou",
+   "phone": "+71-222-555-7179",
+   "registered_agent": "Hangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Pacific Home Surfaces Inc",
+   "country": "US",
+   "address": "6707 Commerce Dr, Anaheim CA",
+   "phone": "+1-871-555-1475",
+   "registered_agent": "Anaheim Agents LLC"
+  },
+  "hs_code": "6907.21",
+  "description": "Ceramic Tile Flooring",
+  "origin": "CN",
+  "transit": [],
+  "declared_value_usd": 6019.83,
+  "weight_kg": 5507.6,
+  "volume_m3": 2.49,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100073",
+  "filed": "2026-06-20",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Dhaka Knitwear Collective Ltd",
+   "country": "BD",
+   "address": "871 Dhaka Industrial Zone, Dhaka",
+   "phone": "+74-310-555-2917",
+   "registered_agent": "Dhaka Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "T-Shirts Garments Knitted",
+  "origin": "BD",
+  "transit": [
+   "SG",
+   "LK"
+  ],
+  "declared_value_usd": 128973.99,
+  "weight_kg": 17611.5,
+  "volume_m3": 75.25,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100031",
+  "filed": "2026-06-11",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Great Lakes Defense Supply LLC",
+   "country": "US",
+   "address": "8892 Commerce Dr, Erie PA",
+   "phone": "+1-212-555-9314",
+   "registered_agent": "Erie Agents LLC"
+  },
+  "hs_code": "9305.20",
+  "description": "Parts Shotgun Barrels",
+  "origin": "DE",
+  "transit": [
+   "NL",
+   "BE"
+  ],
+  "declared_value_usd": 447839.09,
+  "weight_kg": 4187.4,
+  "volume_m3": 2.08,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100006",
+  "filed": "2026-07-13",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Automotive Pistons Valves",
+  "origin": "DE",
+  "transit": [
+   "BE"
+  ],
+  "declared_value_usd": 74729.25,
+  "weight_kg": 5667.0,
+  "volume_m3": 4.0,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100045",
+  "filed": "2026-06-09",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Saigon Garment Export JSC",
+   "country": "VN",
+   "address": "107 Ho Chi Minh City Industrial Zone, Ho Chi Minh City",
+   "phone": "+85-720-555-1716",
+   "registered_agent": "Ho Chi Minh City Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Apparel Garments Knitted",
+  "origin": "VN",
+  "transit": [
+   "SG",
+   "CN"
+  ],
+  "declared_value_usd": 60152.17,
+  "weight_kg": 7381.3,
+  "volume_m3": 30.72,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100126",
+  "filed": "2026-06-30",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Cebu Optics Manufacturing Inc",
+   "country": "PH",
+   "address": "241 Cebu Industrial Zone, Cebu",
+   "phone": "+43-406-555-6218",
+   "registered_agent": "Cebu Corporate Services"
+  },
+  "consignee": {
+   "name": "Summit Peak Outdoor Co",
+   "country": "US",
+   "address": "7732 Commerce Dr, Denver CO",
+   "phone": "+1-835-555-9634",
+   "registered_agent": "Denver Agents LLC"
+  },
+  "hs_code": "9013.10",
+  "description": "Sights Optics Scopes",
+  "origin": "PH",
+  "transit": [],
+  "declared_value_usd": 76000.0,
+  "weight_kg": 420.0,
+  "volume_m3": 1.1,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "hunting equipment"
+ },
+ {
+  "shipment_id": "ENT-2026-100136",
+  "filed": "2026-07-22",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Shenzhen Novapack Plastics Ltd",
+   "country": "CN",
+   "address": "238 Shenzhen Industrial Zone, Shenzhen",
+   "phone": "+72-513-555-1393",
+   "registered_agent": "Shenzhen Corporate Services"
+  },
+  "consignee": {
+   "name": "PC Imports Group LLC",
+   "country": "US",
+   "address": "4410 Harbor Blvd Ste 220, Long Beach CA 90805",
+   "phone": "+1-562-555-0144",
+   "registered_agent": "Registered Agents of California Inc"
+  },
+  "hs_code": "3926.90",
+  "description": "Plastic Household Articles",
+  "origin": "CN",
+  "transit": [],
+  "declared_value_usd": 785.0,
+  "weight_kg": 180.0,
+  "volume_m3": 0.62,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100089",
+  "filed": "2026-07-05",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Dhaka Knitwear Collective Ltd",
+   "country": "BD",
+   "address": "871 Dhaka Industrial Zone, Dhaka",
+   "phone": "+74-310-555-2917",
+   "registered_agent": "Dhaka Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "T-Shirts Cotton Garments",
+  "origin": "BD",
+  "transit": [],
+  "declared_value_usd": 50473.06,
+  "weight_kg": 6810.4,
+  "volume_m3": 26.25,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100135",
+  "filed": "2026-06-20",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Guangzhou Playtime Toys Mfg",
+   "country": "CN",
+   "address": "445 Guangzhou Industrial Zone, Guangzhou",
+   "phone": "+36-757-555-3513",
+   "registered_agent": "Guangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Crestline Trade Partners LLC",
+   "country": "US",
+   "address": "4410 Harbor Blvd Ste 220, Long Beach CA 90805",
+   "phone": "+1-562-555-0144",
+   "registered_agent": "Registered Agents of California Inc"
+  },
+  "hs_code": "6109.10",
+  "description": "General Merchandise",
+  "origin": "CN",
+  "transit": [
+   "KR"
+  ],
+  "declared_value_usd": 24000.0,
+  "weight_kg": 14434.3,
+  "volume_m3": 57.47,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100020",
+  "filed": "2026-07-03",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Valves Parts Engine",
+  "origin": "DE",
+  "transit": [],
+  "declared_value_usd": 129671.75,
+  "weight_kg": 8431.5,
+  "volume_m3": 5.54,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100129",
+  "filed": "2026-06-17",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Anadolu Metal Sanayi A.S.",
+   "country": "TR",
+   "address": "448 Konya Industrial Zone, Konya",
+   "phone": "+82-919-555-1838",
+   "registered_agent": "Konya Corporate Services"
+  },
+  "consignee": {
+   "name": "Great Lakes Defense Supply LLC",
+   "country": "US",
+   "address": "8892 Commerce Dr, Erie PA",
+   "phone": "+1-212-555-9314",
+   "registered_agent": "Erie Agents LLC"
+  },
+  "hs_code": "9305.20",
+  "description": "Receivers Shotgun Rifle",
+  "origin": "TR",
+  "transit": [],
+  "declared_value_usd": 2003885.83,
+  "weight_kg": 980.0,
+  "volume_m3": 0.52,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100040",
+  "filed": "2026-06-29",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Dhaka Knitwear Collective Ltd",
+   "country": "BD",
+   "address": "871 Dhaka Industrial Zone, Dhaka",
+   "phone": "+74-310-555-2917",
+   "registered_agent": "Dhaka Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Apparel Garments Knitted",
+  "origin": "BD",
+  "transit": [
+   "MY",
+   "LK"
+  ],
+  "declared_value_usd": 138912.54,
+  "weight_kg": 15870.6,
+  "volume_m3": 64.02,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100010",
+  "filed": "2026-06-17",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Dhaka Knitwear Collective Ltd",
+   "country": "BD",
+   "address": "871 Dhaka Industrial Zone, Dhaka",
+   "phone": "+74-310-555-2917",
+   "registered_agent": "Dhaka Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Apparel Knitted Garments",
+  "origin": "BD",
+  "transit": [
+   "MY",
+   "SG"
+  ],
+  "declared_value_usd": 95658.38,
+  "weight_kg": 10937.5,
+  "volume_m3": 43.35,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100029",
+  "filed": "2026-07-16",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Cebu Optics Manufacturing Inc",
+   "country": "PH",
+   "address": "241 Cebu Industrial Zone, Cebu",
+   "phone": "+43-406-555-6218",
+   "registered_agent": "Cebu Corporate Services"
+  },
+  "consignee": {
+   "name": "Blue Ridge Sporting Arms Inc",
+   "country": "US",
+   "address": "1010 Commerce Dr, Roanoke VA",
+   "phone": "+1-292-555-7169",
+   "registered_agent": "Roanoke Agents LLC"
+  },
+  "hs_code": "9013.10",
+  "description": "Riflescope Telescopic Scopes",
+  "origin": "PH",
+  "transit": [],
+  "declared_value_usd": 1160991.72,
+  "weight_kg": 6456.0,
+  "volume_m3": 16.06,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100063",
+  "filed": "2026-07-06",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Guangzhou Playtime Toys Mfg",
+   "country": "CN",
+   "address": "445 Guangzhou Industrial Zone, Guangzhou",
+   "phone": "+36-757-555-3513",
+   "registered_agent": "Guangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "9503.00",
+  "description": "Dolls Toys Puzzles",
+  "origin": "CN",
+  "transit": [
+   "SG"
+  ],
+  "declared_value_usd": 138607.81,
+  "weight_kg": 18963.6,
+  "volume_m3": 121.68,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100121",
+  "filed": "2026-06-11",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Bananera Costa Dorada S.A.",
+   "country": "EC",
+   "address": "563 Guayaquil Industrial Zone, Guayaquil",
+   "phone": "+3-900-555-6371",
+   "registered_agent": "Guayaquil Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Bananas Fruit Plantains",
+  "origin": "EC",
+  "transit": [
+   "DO",
+   "BE"
+  ],
+  "declared_value_usd": 9490.64,
+  "weight_kg": 10023.6,
+  "volume_m3": 54.89,
+  "related_party": false,
+  "late_routing_change": true,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100069",
+  "filed": "2026-07-18",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Great Lakes Defense Supply LLC",
+   "country": "US",
+   "address": "8892 Commerce Dr, Erie PA",
+   "phone": "+1-212-555-9314",
+   "registered_agent": "Erie Agents LLC"
+  },
+  "hs_code": "9305.20",
+  "description": "Rifle Parts Barrels",
+  "origin": "DE",
+  "transit": [
+   "NL"
+  ],
+  "declared_value_usd": 467787.43,
+  "weight_kg": 5255.3,
+  "volume_m3": 2.66,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100097",
+  "filed": "2026-06-29",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Saigon Garment Export JSC",
+   "country": "VN",
+   "address": "107 Ho Chi Minh City Industrial Zone, Ho Chi Minh City",
+   "phone": "+85-720-555-1716",
+   "registered_agent": "Ho Chi Minh City Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Shirts T-Shirts Garments",
+  "origin": "VN",
+  "transit": [
+   "CN"
+  ],
+  "declared_value_usd": 119756.35,
+  "weight_kg": 13227.2,
+  "volume_m3": 56.42,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100011",
+  "filed": "2026-06-21",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Dhaka Knitwear Collective Ltd",
+   "country": "BD",
+   "address": "871 Dhaka Industrial Zone, Dhaka",
+   "phone": "+74-310-555-2917",
+   "registered_agent": "Dhaka Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Knitted Cotton Garments",
+  "origin": "BD",
+  "transit": [
+   "LK"
+  ],
+  "declared_value_usd": 139327.66,
+  "weight_kg": 15532.2,
+  "volume_m3": 59.56,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100021",
+  "filed": "2026-06-10",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Bananera Costa Dorada S.A.",
+   "country": "EC",
+   "address": "563 Guayaquil Industrial Zone, Guayaquil",
+   "phone": "+3-900-555-6371",
+   "registered_agent": "Guayaquil Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Bananas Fruit Plantains",
+  "origin": "EC",
+  "transit": [
+   "CO",
+   "PA"
+  ],
+  "declared_value_usd": 6856.4,
+  "weight_kg": 8090.0,
+  "volume_m3": 28.66,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100012",
+  "filed": "2026-06-16",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Qingdao Ironworks Fabrication Co",
+   "country": "CN",
+   "address": "354 Qingdao Industrial Zone, Qingdao",
+   "phone": "+25-942-555-7111",
+   "registered_agent": "Qingdao Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "7326.90",
+  "description": "Brackets Steel Iron",
+  "origin": "CN",
+  "transit": [
+   "SG"
+  ],
+  "declared_value_usd": 42745.16,
+  "weight_kg": 14707.2,
+  "volume_m3": 5.73,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100120",
+  "filed": "2026-07-09",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Andes Verde Export SAC",
+   "country": "PE",
+   "address": "445 Lima Industrial Zone, Lima",
+   "phone": "+79-856-555-2727",
+   "registered_agent": "Lima Corporate Services"
+  },
+  "consignee": {
+   "name": "Harbor Coffee Roasters Inc",
+   "country": "US",
+   "address": "2717 Commerce Dr, Oakland CA",
+   "phone": "+1-643-555-7842",
+   "registered_agent": "Oakland Agents LLC"
+  },
+  "hs_code": "0901.11",
+  "description": "Unroasted Arabica Coffee",
+  "origin": "PE",
+  "transit": [
+   "PA",
+   "DO"
+  ],
+  "declared_value_usd": 29187.63,
+  "weight_kg": 10421.3,
+  "volume_m3": 25.49,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100027",
+  "filed": "2026-07-18",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Dhaka Knitwear Collective Ltd",
+   "country": "BD",
+   "address": "871 Dhaka Industrial Zone, Dhaka",
+   "phone": "+74-310-555-2917",
+   "registered_agent": "Dhaka Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Shirts Knitted T-Shirts",
+  "origin": "BD",
+  "transit": [],
+  "declared_value_usd": 155650.96,
+  "weight_kg": 16957.9,
+  "volume_m3": 69.55,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100068",
+  "filed": "2026-06-10",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Great Lakes Defense Supply LLC",
+   "country": "US",
+   "address": "8892 Commerce Dr, Erie PA",
+   "phone": "+1-212-555-9314",
+   "registered_agent": "Erie Agents LLC"
+  },
+  "hs_code": "9305.20",
+  "description": "Barrels Rifle Shotgun",
+  "origin": "DE",
+  "transit": [],
+  "declared_value_usd": 1571849.11,
+  "weight_kg": 19205.5,
+  "volume_m3": 10.66,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100062",
+  "filed": "2026-07-11",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Saigon Garment Export JSC",
+   "country": "VN",
+   "address": "107 Ho Chi Minh City Industrial Zone, Ho Chi Minh City",
+   "phone": "+85-720-555-1716",
+   "registered_agent": "Ho Chi Minh City Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "T-Shirts Knitted Cotton",
+  "origin": "VN",
+  "transit": [
+   "SG",
+   "MY"
+  ],
+  "declared_value_usd": 158613.77,
+  "weight_kg": 20618.2,
+  "volume_m3": 82.72,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100048",
+  "filed": "2026-06-11",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Hanoi Woodcraft Furniture Co",
+   "country": "VN",
+   "address": "422 Hanoi Industrial Zone, Hanoi",
+   "phone": "+7-923-555-2228",
+   "registered_agent": "Hanoi Corporate Services"
+  },
+  "consignee": {
+   "name": "Castellan Furniture Works Inc",
+   "country": "US",
+   "address": "619 Commerce Dr, High Point NC",
+   "phone": "+1-937-555-9071",
+   "registered_agent": "High Agents LLC"
+  },
+  "hs_code": "9401.61",
+  "description": "Chairs Furniture Seats",
+  "origin": "VN",
+  "transit": [],
+  "declared_value_usd": 42810.81,
+  "weight_kg": 7891.0,
+  "volume_m3": 33.57,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100081",
+  "filed": "2026-06-16",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Cafetales del Eje S.A.S.",
+   "country": "CO",
+   "address": "905 Medellin Industrial Zone, Medellin",
+   "phone": "+36-890-555-8070",
+   "registered_agent": "Medellin Corporate Services"
+  },
+  "consignee": {
+   "name": "Harbor Coffee Roasters Inc",
+   "country": "US",
+   "address": "2717 Commerce Dr, Oakland CA",
+   "phone": "+1-643-555-7842",
+   "registered_agent": "Oakland Agents LLC"
+  },
+  "hs_code": "0901.11",
+  "description": "Coffee Unroasted Beans",
+  "origin": "CO",
+  "transit": [
+   "PA"
+  ],
+  "declared_value_usd": 27414.17,
+  "weight_kg": 7359.6,
+  "volume_m3": 11.36,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100130",
+  "filed": "2026-07-17",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Saigon Garment Export JSC",
+   "country": "VN",
+   "address": "107 Ho Chi Minh City Industrial Zone, Ho Chi Minh City",
+   "phone": "+85-720-555-1716",
+   "registered_agent": "Ho Chi Minh City Corporate Services"
+  },
+  "consignee": {
+   "name": "Pacific Crest Imports LLC",
+   "country": "US",
+   "address": "4410 Harbor Blvd Ste 220, Long Beach CA 90805",
+   "phone": "+1-562-555-0144",
+   "registered_agent": "Registered Agents of California Inc"
+  },
+  "hs_code": "3926.90",
+  "description": "Assorted Household Goods",
+  "origin": "VN",
+  "transit": [
+   "CN"
+  ],
+  "declared_value_usd": 33000.0,
+  "weight_kg": 12084.0,
+  "volume_m3": 39.34,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100134",
+  "filed": "2026-07-07",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Shenzhen Novapack Plastics Ltd",
+   "country": "CN",
+   "address": "238 Shenzhen Industrial Zone, Shenzhen",
+   "phone": "+72-513-555-1393",
+   "registered_agent": "Shenzhen Corporate Services"
+  },
+  "consignee": {
+   "name": "PC Imports Group LLC",
+   "country": "US",
+   "address": "4410 Harbor Blvd Ste 220, Long Beach CA 90805",
+   "phone": "+1-562-555-0144",
+   "registered_agent": "Registered Agents of California Inc"
+  },
+  "hs_code": "6109.10",
+  "description": "Assorted Household Goods",
+  "origin": "CN",
+  "transit": [
+   "KR"
+  ],
+  "declared_value_usd": 28000.0,
+  "weight_kg": 10388.3,
+  "volume_m3": 41.81,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100057",
+  "filed": "2026-06-30",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Qingdao Ironworks Fabrication Co",
+   "country": "CN",
+   "address": "354 Qingdao Industrial Zone, Qingdao",
+   "phone": "+25-942-555-7111",
+   "registered_agent": "Qingdao Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "7326.90",
+  "description": "Brackets Steel Fabricated",
+  "origin": "CN",
+  "transit": [
+   "TW",
+   "KR"
+  ],
+  "declared_value_usd": 26649.13,
+  "weight_kg": 9261.1,
+  "volume_m3": 3.59,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100117",
+  "filed": "2026-06-18",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Cafetales del Eje S.A.S.",
+   "country": "CO",
+   "address": "905 Medellin Industrial Zone, Medellin",
+   "phone": "+36-890-555-8070",
+   "registered_agent": "Medellin Corporate Services"
+  },
+  "consignee": {
+   "name": "Harbor Coffee Roasters Inc",
+   "country": "US",
+   "address": "2717 Commerce Dr, Oakland CA",
+   "phone": "+1-643-555-7842",
+   "registered_agent": "Oakland Agents LLC"
+  },
+  "hs_code": "0901.11",
+  "description": "Green Unroasted Beans",
+  "origin": "CO",
+  "transit": [],
+  "declared_value_usd": 65232.84,
+  "weight_kg": 15604.7,
+  "volume_m3": 25.49,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100077",
+  "filed": "2026-07-10",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Cafetales del Eje S.A.S.",
+   "country": "CO",
+   "address": "905 Medellin Industrial Zone, Medellin",
+   "phone": "+36-890-555-8070",
+   "registered_agent": "Medellin Corporate Services"
+  },
+  "consignee": {
+   "name": "Harbor Coffee Roasters Inc",
+   "country": "US",
+   "address": "2717 Commerce Dr, Oakland CA",
+   "phone": "+1-643-555-7842",
+   "registered_agent": "Oakland Agents LLC"
+  },
+  "hs_code": "0901.11",
+  "description": "Unroasted Green Coffee",
+  "origin": "CO",
+  "transit": [
+   "PA"
+  ],
+  "declared_value_usd": 61798.88,
+  "weight_kg": 17112.5,
+  "volume_m3": 26.49,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100111",
+  "filed": "2026-07-10",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Bananera Costa Dorada S.A.",
+   "country": "EC",
+   "address": "563 Guayaquil Industrial Zone, Guayaquil",
+   "phone": "+3-900-555-6371",
+   "registered_agent": "Guayaquil Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Fresh Fruit Bananas",
+  "origin": "EC",
+  "transit": [
+   "PA",
+   "CO"
+  ],
+  "declared_value_usd": 8901.14,
+  "weight_kg": 10114.0,
+  "volume_m3": 35.37,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100005",
+  "filed": "2026-07-02",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Officine Meccaniche Tarano SpA",
+   "country": "IT",
+   "address": "501 Brescia Industrial Zone, Brescia",
+   "phone": "+85-234-555-3185",
+   "registered_agent": "Brescia Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8479.89",
+  "description": "Machine Appliance Machinery",
+  "origin": "IT",
+  "transit": [
+   "ES",
+   "NL"
+  ],
+  "declared_value_usd": 60456.55,
+  "weight_kg": 4889.7,
+  "volume_m3": 6.29,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100016",
+  "filed": "2026-06-27",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Hanoi Woodcraft Furniture Co",
+   "country": "VN",
+   "address": "422 Hanoi Industrial Zone, Hanoi",
+   "phone": "+7-923-555-2228",
+   "registered_agent": "Hanoi Corporate Services"
+  },
+  "consignee": {
+   "name": "Castellan Furniture Works Inc",
+   "country": "US",
+   "address": "619 Commerce Dr, High Point NC",
+   "phone": "+1-937-555-9071",
+   "registered_agent": "High Agents LLC"
+  },
+  "hs_code": "9401.61",
+  "description": "Seats Wooden Furniture",
+  "origin": "VN",
+  "transit": [
+   "CN",
+   "MY"
+  ],
+  "declared_value_usd": 74152.08,
+  "weight_kg": 15873.2,
+  "volume_m3": 64.34,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100104",
+  "filed": "2026-06-19",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Hanoi Woodcraft Furniture Co",
+   "country": "VN",
+   "address": "422 Hanoi Industrial Zone, Hanoi",
+   "phone": "+7-923-555-2228",
+   "registered_agent": "Hanoi Corporate Services"
+  },
+  "consignee": {
+   "name": "Castellan Furniture Works Inc",
+   "country": "US",
+   "address": "619 Commerce Dr, High Point NC",
+   "phone": "+1-937-555-9071",
+   "registered_agent": "High Agents LLC"
+  },
+  "hs_code": "9401.61",
+  "description": "Seats Furniture Upholstered",
+  "origin": "VN",
+  "transit": [],
+  "declared_value_usd": 67860.93,
+  "weight_kg": 12498.0,
+  "volume_m3": 48.96,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100030",
+  "filed": "2026-07-14",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Cebu Optics Manufacturing Inc",
+   "country": "PH",
+   "address": "241 Cebu Industrial Zone, Cebu",
+   "phone": "+43-406-555-6218",
+   "registered_agent": "Cebu Corporate Services"
+  },
+  "consignee": {
+   "name": "Blue Ridge Sporting Arms Inc",
+   "country": "US",
+   "address": "1010 Commerce Dr, Roanoke VA",
+   "phone": "+1-292-555-7169",
+   "registered_agent": "Roanoke Agents LLC"
+  },
+  "hs_code": "9013.10",
+  "description": "Telescopic Sights Optics",
+  "origin": "PH",
+  "transit": [
+   "SG"
+  ],
+  "declared_value_usd": 2794182.51,
+  "weight_kg": 17422.8,
+  "volume_m3": 46.43,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100122",
+  "filed": "2026-06-18",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Bananera Costa Dorada S.A.",
+   "country": "EC",
+   "address": "563 Guayaquil Industrial Zone, Guayaquil",
+   "phone": "+3-900-555-6371",
+   "registered_agent": "Guayaquil Corporate Services"
+  },
+  "consignee": {
+   "name": "Crestline Trade Partners LLC",
+   "country": "US",
+   "address": "4410 Harbor Blvd Ste 220, Long Beach CA 90805",
+   "phone": "+1-562-555-0144",
+   "registered_agent": "Registered Agents of California Inc"
+  },
+  "hs_code": "0803.90",
+  "description": "Plantains Fresh Bananas",
+  "origin": "EC",
+  "transit": [
+   "VE",
+   "NL"
+  ],
+  "declared_value_usd": 20003.85,
+  "weight_kg": 16562.8,
+  "volume_m3": 90.76,
+  "related_party": false,
+  "late_routing_change": true,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100034",
+  "filed": "2026-07-13",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Frutas del Istmo S.A.",
+   "country": "GT",
+   "address": "835 Guatemala City Industrial Zone, Guatemala City",
+   "phone": "+21-927-555-2998",
+   "registered_agent": "Guatemala City Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Plantains Fresh Fruit",
+  "origin": "GT",
+  "transit": [
+   "MX"
+  ],
+  "declared_value_usd": 15254.05,
+  "weight_kg": 17070.0,
+  "volume_m3": 62.9,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100039",
+  "filed": "2026-06-10",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Engine Pistons Parts",
+  "origin": "DE",
+  "transit": [
+   "NL"
+  ],
+  "declared_value_usd": 141973.6,
+  "weight_kg": 10875.3,
+  "volume_m3": 7.11,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100035",
+  "filed": "2026-06-22",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Hangzhou Brightline Ceramics Co Ltd",
+   "country": "CN",
+   "address": "856 Hangzhou Industrial Zone, Hangzhou",
+   "phone": "+71-222-555-7179",
+   "registered_agent": "Hangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Pacific Home Surfaces Inc",
+   "country": "US",
+   "address": "6707 Commerce Dr, Anaheim CA",
+   "phone": "+1-871-555-1475",
+   "registered_agent": "Anaheim Agents LLC"
+  },
+  "hs_code": "6907.21",
+  "description": "Tile Tiles Flooring",
+  "origin": "CN",
+  "transit": [
+   "TW",
+   "KR"
+  ],
+  "declared_value_usd": 14776.81,
+  "weight_kg": 15281.0,
+  "volume_m3": 7.16,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100072",
+  "filed": "2026-06-15",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Cebu Optics Manufacturing Inc",
+   "country": "PH",
+   "address": "241 Cebu Industrial Zone, Cebu",
+   "phone": "+43-406-555-6218",
+   "registered_agent": "Cebu Corporate Services"
+  },
+  "consignee": {
+   "name": "Blue Ridge Sporting Arms Inc",
+   "country": "US",
+   "address": "1010 Commerce Dr, Roanoke VA",
+   "phone": "+1-292-555-7169",
+   "registered_agent": "Roanoke Agents LLC"
+  },
+  "hs_code": "9013.10",
+  "description": "Sights Telescopic Riflescope",
+  "origin": "PH",
+  "transit": [],
+  "declared_value_usd": 2708320.83,
+  "weight_kg": 13617.1,
+  "volume_m3": 33.78,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100083",
+  "filed": "2026-07-01",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Shenzhen Novapack Plastics Ltd",
+   "country": "CN",
+   "address": "238 Shenzhen Industrial Zone, Shenzhen",
+   "phone": "+72-513-555-1393",
+   "registered_agent": "Shenzhen Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "3926.90",
+  "description": "Articles Containers Fittings",
+  "origin": "CN",
+  "transit": [],
+  "declared_value_usd": 59990.22,
+  "weight_kg": 14494.5,
+  "volume_m3": 51.22,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100055",
+  "filed": "2026-07-16",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Dhaka Knitwear Collective Ltd",
+   "country": "BD",
+   "address": "871 Dhaka Industrial Zone, Dhaka",
+   "phone": "+74-310-555-2917",
+   "registered_agent": "Dhaka Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Cotton Apparel T-Shirts",
+  "origin": "BD",
+  "transit": [
+   "SG"
+  ],
+  "declared_value_usd": 50965.77,
+  "weight_kg": 6218.9,
+  "volume_m3": 26.35,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100091",
+  "filed": "2026-06-18",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Hanoi Woodcraft Furniture Co",
+   "country": "VN",
+   "address": "422 Hanoi Industrial Zone, Hanoi",
+   "phone": "+7-923-555-2228",
+   "registered_agent": "Hanoi Corporate Services"
+  },
+  "consignee": {
+   "name": "Castellan Furniture Works Inc",
+   "country": "US",
+   "address": "619 Commerce Dr, High Point NC",
+   "phone": "+1-937-555-9071",
+   "registered_agent": "High Agents LLC"
+  },
+  "hs_code": "9401.61",
+  "description": "Upholstered Seats Furniture",
+  "origin": "VN",
+  "transit": [],
+  "declared_value_usd": 90403.63,
+  "weight_kg": 20771.9,
+  "volume_m3": 84.84,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100084",
+  "filed": "2026-07-21",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Officine Meccaniche Tarano SpA",
+   "country": "IT",
+   "address": "501 Brescia Industrial Zone, Brescia",
+   "phone": "+85-234-555-3185",
+   "registered_agent": "Brescia Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8479.89",
+  "description": "Machine Industrial Appliance",
+  "origin": "IT",
+  "transit": [
+   "NL",
+   "ES"
+  ],
+  "declared_value_usd": 149502.06,
+  "weight_kg": 12192.1,
+  "volume_m3": 15.85,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100023",
+  "filed": "2026-07-12",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Shenzhen Novapack Plastics Ltd",
+   "country": "CN",
+   "address": "238 Shenzhen Industrial Zone, Shenzhen",
+   "phone": "+72-513-555-1393",
+   "registered_agent": "Shenzhen Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "3926.90",
+  "description": "Fittings Plastic Containers",
+  "origin": "CN",
+  "transit": [],
+  "declared_value_usd": 64808.34,
+  "weight_kg": 15166.0,
+  "volume_m3": 50.47,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100051",
+  "filed": "2026-06-27",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Pistons Engine Valves",
+  "origin": "DE",
+  "transit": [
+   "BE"
+  ],
+  "declared_value_usd": 275820.55,
+  "weight_kg": 20633.8,
+  "volume_m3": 13.79,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100133",
+  "filed": "2026-07-17",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Saigon Garment Export JSC",
+   "country": "VN",
+   "address": "107 Ho Chi Minh City Industrial Zone, Ho Chi Minh City",
+   "phone": "+85-720-555-1716",
+   "registered_agent": "Ho Chi Minh City Corporate Services"
+  },
+  "consignee": {
+   "name": "Pacific Crest Imports LLC",
+   "country": "US",
+   "address": "4410 Harbor Blvd Ste 220, Long Beach CA 90805",
+   "phone": "+1-562-555-0144",
+   "registered_agent": "Registered Agents of California Inc"
+  },
+  "hs_code": "6109.10",
+  "description": "Assorted Household Goods",
+  "origin": "VN",
+  "transit": [
+   "SG"
+  ],
+  "declared_value_usd": 48803.0,
+  "weight_kg": 11174.8,
+  "volume_m3": 46.06,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100132",
+  "filed": "2026-07-19",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Guangzhou Playtime Toys Mfg",
+   "country": "CN",
+   "address": "445 Guangzhou Industrial Zone, Guangzhou",
+   "phone": "+36-757-555-3513",
+   "registered_agent": "Guangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Pacific Crest Imports LLC",
+   "country": "US",
+   "address": "4410 Harbor Blvd Ste 220, Long Beach CA 90805",
+   "phone": "+1-562-555-0144",
+   "registered_agent": "Registered Agents of California Inc"
+  },
+  "hs_code": "9503.00",
+  "description": "General Merchandise",
+  "origin": "CN",
+  "transit": [
+   "TW",
+   "JP"
+  ],
+  "declared_value_usd": 35620.0,
+  "weight_kg": 12402.5,
+  "volume_m3": 80.31,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100118",
+  "filed": "2026-07-20",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Monterrey Autopartes SA de CV",
+   "country": "MX",
+   "address": "258 Monterrey Industrial Zone, Monterrey",
+   "phone": "+14-643-555-6538",
+   "registered_agent": "Monterrey Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Automotive Pistons Parts",
+  "origin": "MX",
+  "transit": [],
+  "declared_value_usd": 190145.13,
+  "weight_kg": 12656.4,
+  "volume_m3": 8.19,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100033",
+  "filed": "2026-06-24",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Frutas del Istmo S.A.",
+   "country": "GT",
+   "address": "835 Guatemala City Industrial Zone, Guatemala City",
+   "phone": "+21-927-555-2998",
+   "registered_agent": "Guatemala City Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Fresh Bananas Plantains",
+  "origin": "GT",
+  "transit": [],
+  "declared_value_usd": 10886.0,
+  "weight_kg": 10878.0,
+  "volume_m3": 36.21,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100095",
+  "filed": "2026-06-27",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Hangzhou Brightline Ceramics Co Ltd",
+   "country": "CN",
+   "address": "856 Hangzhou Industrial Zone, Hangzhou",
+   "phone": "+71-222-555-7179",
+   "registered_agent": "Hangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Pacific Home Surfaces Inc",
+   "country": "US",
+   "address": "6707 Commerce Dr, Anaheim CA",
+   "phone": "+1-871-555-1475",
+   "registered_agent": "Anaheim Agents LLC"
+  },
+  "hs_code": "6907.21",
+  "description": "Ceramic Porcelain Tile",
+  "origin": "CN",
+  "transit": [],
+  "declared_value_usd": 2825.25,
+  "weight_kg": 2661.9,
+  "volume_m3": 1.32,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100049",
+  "filed": "2026-07-20",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Hangzhou Brightline Ceramics Co Ltd",
+   "country": "CN",
+   "address": "856 Hangzhou Industrial Zone, Hangzhou",
+   "phone": "+71-222-555-7179",
+   "registered_agent": "Hangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Pacific Home Surfaces Inc",
+   "country": "US",
+   "address": "6707 Commerce Dr, Anaheim CA",
+   "phone": "+1-871-555-1475",
+   "registered_agent": "Anaheim Agents LLC"
+  },
+  "hs_code": "6907.21",
+  "description": "Tile Ceramic Tiles",
+  "origin": "CN",
+  "transit": [],
+  "declared_value_usd": 13953.74,
+  "weight_kg": 12859.7,
+  "volume_m3": 5.84,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100102",
+  "filed": "2026-06-25",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Parts Engine Automotive",
+  "origin": "DE",
+  "transit": [
+   "NL"
+  ],
+  "declared_value_usd": 118798.35,
+  "weight_kg": 8134.8,
+  "volume_m3": 5.51,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100085",
+  "filed": "2026-06-16",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Cafetales del Eje S.A.S.",
+   "country": "CO",
+   "address": "905 Medellin Industrial Zone, Medellin",
+   "phone": "+36-890-555-8070",
+   "registered_agent": "Medellin Corporate Services"
+  },
+  "consignee": {
+   "name": "Harbor Coffee Roasters Inc",
+   "country": "US",
+   "address": "2717 Commerce Dr, Oakland CA",
+   "phone": "+1-643-555-7842",
+   "registered_agent": "Oakland Agents LLC"
+  },
+  "hs_code": "0901.11",
+  "description": "Beans Green Unroasted",
+  "origin": "CO",
+  "transit": [
+   "PA"
+  ],
+  "declared_value_usd": 54930.02,
+  "weight_kg": 12569.9,
+  "volume_m3": 22.02,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100137",
+  "filed": "2026-07-12",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Guangzhou Playtime Toys Mfg",
+   "country": "CN",
+   "address": "445 Guangzhou Industrial Zone, Guangzhou",
+   "phone": "+36-757-555-3513",
+   "registered_agent": "Guangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Crestline Trade Partners LLC",
+   "country": "US",
+   "address": "4410 Harbor Blvd Ste 220, Long Beach CA 90805",
+   "phone": "+1-562-555-0144",
+   "registered_agent": "Registered Agents of California Inc"
+  },
+  "hs_code": "9503.00",
+  "description": "Models Puzzles Games",
+  "origin": "CN",
+  "transit": [
+   "SG"
+  ],
+  "declared_value_usd": 2450.0,
+  "weight_kg": 520.0,
+  "volume_m3": 3.3,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100043",
+  "filed": "2026-07-09",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Guangzhou Playtime Toys Mfg",
+   "country": "CN",
+   "address": "445 Guangzhou Industrial Zone, Guangzhou",
+   "phone": "+36-757-555-3513",
+   "registered_agent": "Guangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "9503.00",
+  "description": "Puzzles Games Models",
+  "origin": "CN",
+  "transit": [
+   "TW"
+  ],
+  "declared_value_usd": 82623.06,
+  "weight_kg": 12105.0,
+  "volume_m3": 79.72,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100036",
+  "filed": "2026-07-17",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Bananera Costa Dorada S.A.",
+   "country": "EC",
+   "address": "563 Guayaquil Industrial Zone, Guayaquil",
+   "phone": "+3-900-555-6371",
+   "registered_agent": "Guayaquil Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Fresh Plantains Bananas",
+  "origin": "EC",
+  "transit": [
+   "PA"
+  ],
+  "declared_value_usd": 16349.11,
+  "weight_kg": 19861.2,
+  "volume_m3": 74.11,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100078",
+  "filed": "2026-07-01",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Frutas del Istmo S.A.",
+   "country": "GT",
+   "address": "835 Guatemala City Industrial Zone, Guatemala City",
+   "phone": "+21-927-555-2998",
+   "registered_agent": "Guatemala City Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Plantains Bananas Fresh",
+  "origin": "GT",
+  "transit": [
+   "MX"
+  ],
+  "declared_value_usd": 4006.36,
+  "weight_kg": 3991.3,
+  "volume_m3": 14.3,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100090",
+  "filed": "2026-06-13",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Hanoi Woodcraft Furniture Co",
+   "country": "VN",
+   "address": "422 Hanoi Industrial Zone, Hanoi",
+   "phone": "+7-923-555-2228",
+   "registered_agent": "Hanoi Corporate Services"
+  },
+  "consignee": {
+   "name": "Castellan Furniture Works Inc",
+   "country": "US",
+   "address": "619 Commerce Dr, High Point NC",
+   "phone": "+1-937-555-9071",
+   "registered_agent": "High Agents LLC"
+  },
+  "hs_code": "9401.61",
+  "description": "Furniture Upholstered Seats",
+  "origin": "VN",
+  "transit": [],
+  "declared_value_usd": 117191.98,
+  "weight_kg": 20746.4,
+  "volume_m3": 91.34,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100025",
+  "filed": "2026-07-04",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Great Lakes Defense Supply LLC",
+   "country": "US",
+   "address": "8892 Commerce Dr, Erie PA",
+   "phone": "+1-212-555-9314",
+   "registered_agent": "Erie Agents LLC"
+  },
+  "hs_code": "9305.20",
+  "description": "Receivers Shotgun Rifle",
+  "origin": "DE",
+  "transit": [
+   "BE"
+  ],
+  "declared_value_usd": 318790.83,
+  "weight_kg": 3616.5,
+  "volume_m3": 1.93,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100112",
+  "filed": "2026-07-13",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Parts Engine Pistons",
+  "origin": "DE",
+  "transit": [
+   "NL"
+  ],
+  "declared_value_usd": 46275.74,
+  "weight_kg": 3793.7,
+  "volume_m3": 2.69,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100008",
+  "filed": "2026-07-07",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Cebu Optics Manufacturing Inc",
+   "country": "PH",
+   "address": "241 Cebu Industrial Zone, Cebu",
+   "phone": "+43-406-555-6218",
+   "registered_agent": "Cebu Corporate Services"
+  },
+  "consignee": {
+   "name": "Blue Ridge Sporting Arms Inc",
+   "country": "US",
+   "address": "1010 Commerce Dr, Roanoke VA",
+   "phone": "+1-292-555-7169",
+   "registered_agent": "Roanoke Agents LLC"
+  },
+  "hs_code": "9013.10",
+  "description": "Optics Sights Scopes",
+  "origin": "PH",
+  "transit": [],
+  "declared_value_usd": 3418215.06,
+  "weight_kg": 17613.0,
+  "volume_m3": 42.01,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100099",
+  "filed": "2026-07-18",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Guangzhou Playtime Toys Mfg",
+   "country": "CN",
+   "address": "445 Guangzhou Industrial Zone, Guangzhou",
+   "phone": "+36-757-555-3513",
+   "registered_agent": "Guangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "9503.00",
+  "description": "Puzzles Toys Models",
+  "origin": "CN",
+  "transit": [
+   "SG",
+   "JP"
+  ],
+  "declared_value_usd": 108049.41,
+  "weight_kg": 17662.5,
+  "volume_m3": 107.88,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100059",
+  "filed": "2026-07-20",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Hangzhou Brightline Ceramics Co Ltd",
+   "country": "CN",
+   "address": "856 Hangzhou Industrial Zone, Hangzhou",
+   "phone": "+71-222-555-7179",
+   "registered_agent": "Hangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Pacific Home Surfaces Inc",
+   "country": "US",
+   "address": "6707 Commerce Dr, Anaheim CA",
+   "phone": "+1-871-555-1475",
+   "registered_agent": "Anaheim Agents LLC"
+  },
+  "hs_code": "6907.21",
+  "description": "Flooring Tile Tiles",
+  "origin": "CN",
+  "transit": [
+   "JP"
+  ],
+  "declared_value_usd": 7117.17,
+  "weight_kg": 6402.8,
+  "volume_m3": 2.94,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100108",
+  "filed": "2026-07-03",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Cebu Optics Manufacturing Inc",
+   "country": "PH",
+   "address": "241 Cebu Industrial Zone, Cebu",
+   "phone": "+43-406-555-6218",
+   "registered_agent": "Cebu Corporate Services"
+  },
+  "consignee": {
+   "name": "Blue Ridge Sporting Arms Inc",
+   "country": "US",
+   "address": "1010 Commerce Dr, Roanoke VA",
+   "phone": "+1-292-555-7169",
+   "registered_agent": "Roanoke Agents LLC"
+  },
+  "hs_code": "9013.10",
+  "description": "Optics Telescopic Riflescope",
+  "origin": "PH",
+  "transit": [
+   "TW",
+   "SG"
+  ],
+  "declared_value_usd": 1040657.88,
+  "weight_kg": 6427.4,
+  "volume_m3": 16.11,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100065",
+  "filed": "2026-06-17",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Shenzhen Novapack Plastics Ltd",
+   "country": "CN",
+   "address": "238 Shenzhen Industrial Zone, Shenzhen",
+   "phone": "+72-513-555-1393",
+   "registered_agent": "Shenzhen Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "3926.90",
+  "description": "Housewares Fittings Plastic",
+  "origin": "CN",
+  "transit": [],
+  "declared_value_usd": 13098.67,
+  "weight_kg": 3479.2,
+  "volume_m3": 12.12,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100109",
+  "filed": "2026-06-26",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Valves Pistons Automotive",
+  "origin": "DE",
+  "transit": [],
+  "declared_value_usd": 195203.94,
+  "weight_kg": 14582.5,
+  "volume_m3": 10.03,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100037",
+  "filed": "2026-07-01",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Frutas del Istmo S.A.",
+   "country": "GT",
+   "address": "835 Guatemala City Industrial Zone, Guatemala City",
+   "phone": "+21-927-555-2998",
+   "registered_agent": "Guatemala City Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Plantains Bananas Fresh",
+  "origin": "GT",
+  "transit": [
+   "MX"
+  ],
+  "declared_value_usd": 6339.01,
+  "weight_kg": 7292.0,
+  "volume_m3": 27.51,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100074",
+  "filed": "2026-06-17",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Great Lakes Defense Supply LLC",
+   "country": "US",
+   "address": "8892 Commerce Dr, Erie PA",
+   "phone": "+1-212-555-9314",
+   "registered_agent": "Erie Agents LLC"
+  },
+  "hs_code": "9305.20",
+  "description": "Shotgun Parts Barrels",
+  "origin": "DE",
+  "transit": [
+   "NL"
+  ],
+  "declared_value_usd": 809631.51,
+  "weight_kg": 7487.7,
+  "volume_m3": 3.67,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100013",
+  "filed": "2026-06-23",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Great Lakes Defense Supply LLC",
+   "country": "US",
+   "address": "8892 Commerce Dr, Erie PA",
+   "phone": "+1-212-555-9314",
+   "registered_agent": "Erie Agents LLC"
+  },
+  "hs_code": "9305.20",
+  "description": "Rifle Receivers Parts",
+  "origin": "DE",
+  "transit": [
+   "NL"
+  ],
+  "declared_value_usd": 1078535.84,
+  "weight_kg": 13244.0,
+  "volume_m3": 7.24,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100082",
+  "filed": "2026-06-09",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Great Lakes Defense Supply LLC",
+   "country": "US",
+   "address": "8892 Commerce Dr, Erie PA",
+   "phone": "+1-212-555-9314",
+   "registered_agent": "Erie Agents LLC"
+  },
+  "hs_code": "9305.20",
+  "description": "Receivers Rifle Parts",
+  "origin": "DE",
+  "transit": [],
+  "declared_value_usd": 2060800.93,
+  "weight_kg": 20151.4,
+  "volume_m3": 11.14,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100127",
+  "filed": "2026-06-10",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Meridian Optics Trading",
+   "country": "AE",
+   "address": "557 Dubai Industrial Zone, Dubai",
+   "phone": "+61-572-555-9988",
+   "registered_agent": "Dubai Corporate Services"
+  },
+  "consignee": {
+   "name": "Summit Peak Outdoor Co",
+   "country": "US",
+   "address": "7732 Commerce Dr, Denver CO",
+   "phone": "+1-835-555-9634",
+   "registered_agent": "Denver Agents LLC"
+  },
+  "hs_code": "9013.10",
+  "description": "Riflescope Optics Telescopic",
+  "origin": "AE",
+  "transit": [
+   "SG"
+  ],
+  "declared_value_usd": 54000.0,
+  "weight_kg": 310.0,
+  "volume_m3": 0.8,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "sporting goods"
+ },
+ {
+  "shipment_id": "ENT-2026-100107",
+  "filed": "2026-06-21",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Officine Meccaniche Tarano SpA",
+   "country": "IT",
+   "address": "501 Brescia Industrial Zone, Brescia",
+   "phone": "+85-234-555-3185",
+   "registered_agent": "Brescia Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8479.89",
+  "description": "Appliance Mechanical Machinery",
+  "origin": "IT",
+  "transit": [],
+  "declared_value_usd": 99403.5,
+  "weight_kg": 9591.1,
+  "volume_m3": 12.22,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100003",
+  "filed": "2026-06-12",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Shenzhen Novapack Plastics Ltd",
+   "country": "CN",
+   "address": "238 Shenzhen Industrial Zone, Shenzhen",
+   "phone": "+72-513-555-1393",
+   "registered_agent": "Shenzhen Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "3926.90",
+  "description": "Housewares Fittings Articles",
+  "origin": "CN",
+  "transit": [],
+  "declared_value_usd": 64206.09,
+  "weight_kg": 16617.3,
+  "volume_m3": 54.33,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100042",
+  "filed": "2026-06-09",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Dhaka Knitwear Collective Ltd",
+   "country": "BD",
+   "address": "871 Dhaka Industrial Zone, Dhaka",
+   "phone": "+74-310-555-2917",
+   "registered_agent": "Dhaka Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Cotton Garments Knitted",
+  "origin": "BD",
+  "transit": [],
+  "declared_value_usd": 58309.39,
+  "weight_kg": 6420.7,
+  "volume_m3": 26.21,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100050",
+  "filed": "2026-06-25",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Frutas del Istmo S.A.",
+   "country": "GT",
+   "address": "835 Guatemala City Industrial Zone, Guatemala City",
+   "phone": "+21-927-555-2998",
+   "registered_agent": "Guatemala City Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Plantains Fruit Bananas",
+  "origin": "GT",
+  "transit": [
+   "MX"
+  ],
+  "declared_value_usd": 7590.88,
+  "weight_kg": 8209.9,
+  "volume_m3": 27.87,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100026",
+  "filed": "2026-06-29",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Monterrey Autopartes SA de CV",
+   "country": "MX",
+   "address": "258 Monterrey Industrial Zone, Monterrey",
+   "phone": "+14-643-555-6538",
+   "registered_agent": "Monterrey Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Automotive Engine Pistons",
+  "origin": "MX",
+  "transit": [],
+  "declared_value_usd": 168017.37,
+  "weight_kg": 12606.7,
+  "volume_m3": 8.3,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100019",
+  "filed": "2026-07-14",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Bananera Costa Dorada S.A.",
+   "country": "EC",
+   "address": "563 Guayaquil Industrial Zone, Guayaquil",
+   "phone": "+3-900-555-6371",
+   "registered_agent": "Guayaquil Corporate Services"
+  },
+  "consignee": {
+   "name": "Tri-State Produce Partners LLC",
+   "country": "US",
+   "address": "1385 Commerce Dr, Elizabeth NJ",
+   "phone": "+1-774-555-1055",
+   "registered_agent": "Elizabeth Agents LLC"
+  },
+  "hs_code": "0803.90",
+  "description": "Bananas Fresh Plantains",
+  "origin": "EC",
+  "transit": [
+   "CO"
+  ],
+  "declared_value_usd": 10507.99,
+  "weight_kg": 11623.5,
+  "volume_m3": 39.19,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100113",
+  "filed": "2026-07-07",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Saigon Garment Export JSC",
+   "country": "VN",
+   "address": "107 Ho Chi Minh City Industrial Zone, Ho Chi Minh City",
+   "phone": "+85-720-555-1716",
+   "registered_agent": "Ho Chi Minh City Corporate Services"
+  },
+  "consignee": {
+   "name": "Eastline Apparel Group LLC",
+   "country": "US",
+   "address": "8548 Commerce Dr, Newark NJ",
+   "phone": "+1-842-555-5796",
+   "registered_agent": "Newark Agents LLC"
+  },
+  "hs_code": "6109.10",
+  "description": "Knitted Cotton Apparel",
+  "origin": "VN",
+  "transit": [
+   "MY",
+   "CN"
+  ],
+  "declared_value_usd": 58408.23,
+  "weight_kg": 7963.0,
+  "volume_m3": 33.26,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100071",
+  "filed": "2026-07-12",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Monterrey Autopartes SA de CV",
+   "country": "MX",
+   "address": "258 Monterrey Industrial Zone, Monterrey",
+   "phone": "+14-643-555-6538",
+   "registered_agent": "Monterrey Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Valves Engine Parts",
+  "origin": "MX",
+  "transit": [],
+  "declared_value_usd": 289791.71,
+  "weight_kg": 19142.8,
+  "volume_m3": 12.08,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100101",
+  "filed": "2026-06-24",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Guangzhou Playtime Toys Mfg",
+   "country": "CN",
+   "address": "445 Guangzhou Industrial Zone, Guangzhou",
+   "phone": "+36-757-555-3513",
+   "registered_agent": "Guangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "9503.00",
+  "description": "Dolls Models Games",
+  "origin": "CN",
+  "transit": [
+   "JP"
+  ],
+  "declared_value_usd": 74660.58,
+  "weight_kg": 10793.5,
+  "volume_m3": 63.52,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100022",
+  "filed": "2026-07-11",
+  "port_of_entry": "New York/Newark",
+  "shipper": {
+   "name": "Cafetales del Eje S.A.S.",
+   "country": "CO",
+   "address": "905 Medellin Industrial Zone, Medellin",
+   "phone": "+36-890-555-8070",
+   "registered_agent": "Medellin Corporate Services"
+  },
+  "consignee": {
+   "name": "Harbor Coffee Roasters Inc",
+   "country": "US",
+   "address": "2717 Commerce Dr, Oakland CA",
+   "phone": "+1-643-555-7842",
+   "registered_agent": "Oakland Agents LLC"
+  },
+  "hs_code": "0901.11",
+  "description": "Green Coffee Beans",
+  "origin": "CO",
+  "transit": [
+   "PA"
+  ],
+  "declared_value_usd": 14095.19,
+  "weight_kg": 3157.1,
+  "volume_m3": 5.35,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100015",
+  "filed": "2026-06-28",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Guangzhou Playtime Toys Mfg",
+   "country": "CN",
+   "address": "445 Guangzhou Industrial Zone, Guangzhou",
+   "phone": "+36-757-555-3513",
+   "registered_agent": "Guangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "9503.00",
+  "description": "Models Games Puzzles",
+  "origin": "CN",
+  "transit": [],
+  "declared_value_usd": 49574.54,
+  "weight_kg": 7247.1,
+  "volume_m3": 45.74,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100046",
+  "filed": "2026-07-19",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Hangzhou Brightline Ceramics Co Ltd",
+   "country": "CN",
+   "address": "856 Hangzhou Industrial Zone, Hangzhou",
+   "phone": "+71-222-555-7179",
+   "registered_agent": "Hangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Pacific Home Surfaces Inc",
+   "country": "US",
+   "address": "6707 Commerce Dr, Anaheim CA",
+   "phone": "+1-871-555-1475",
+   "registered_agent": "Anaheim Agents LLC"
+  },
+  "hs_code": "6907.21",
+  "description": "Porcelain Ceramic Tile",
+  "origin": "CN",
+  "transit": [],
+  "declared_value_usd": 24257.2,
+  "weight_kg": 20862.4,
+  "volume_m3": 10.38,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100004",
+  "filed": "2026-06-14",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Hangzhou Brightline Ceramics Co Ltd",
+   "country": "CN",
+   "address": "856 Hangzhou Industrial Zone, Hangzhou",
+   "phone": "+71-222-555-7179",
+   "registered_agent": "Hangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Pacific Home Surfaces Inc",
+   "country": "US",
+   "address": "6707 Commerce Dr, Anaheim CA",
+   "phone": "+1-871-555-1475",
+   "registered_agent": "Anaheim Agents LLC"
+  },
+  "hs_code": "6907.21",
+  "description": "Tile Porcelain Ceramic",
+  "origin": "CN",
+  "transit": [
+   "JP"
+  ],
+  "declared_value_usd": 16139.73,
+  "weight_kg": 13736.4,
+  "volume_m3": 6.91,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100096",
+  "filed": "2026-07-23",
+  "port_of_entry": "Los Angeles/Long Beach",
+  "shipper": {
+   "name": "Qingdao Ironworks Fabrication Co",
+   "country": "CN",
+   "address": "354 Qingdao Industrial Zone, Qingdao",
+   "phone": "+25-942-555-7111",
+   "registered_agent": "Qingdao Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "7326.90",
+  "description": "Fabricated Brackets Metal",
+  "origin": "CN",
+  "transit": [
+   "KR",
+   "JP"
+  ],
+  "declared_value_usd": 46628.04,
+  "weight_kg": 12756.1,
+  "volume_m3": 4.98,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100124",
+  "filed": "2026-07-05",
+  "port_of_entry": "Savannah",
+  "shipper": {
+   "name": "Hangzhou Brightline Ceramics Co Ltd",
+   "country": "CN",
+   "address": "856 Hangzhou Industrial Zone, Hangzhou",
+   "phone": "+71-222-555-7179",
+   "registered_agent": "Hangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Pacific Home Surfaces Inc",
+   "country": "US",
+   "address": "6707 Commerce Dr, Anaheim CA",
+   "phone": "+1-871-555-1475",
+   "registered_agent": "Anaheim Agents LLC"
+  },
+  "hs_code": "6907.21",
+  "description": "Tile Porcelain Flooring",
+  "origin": "CN",
+  "transit": [
+   "VE",
+   "NL"
+  ],
+  "declared_value_usd": 4313.4,
+  "weight_kg": 11710.0,
+  "volume_m3": 10.39,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100018",
+  "filed": "2026-07-09",
+  "port_of_entry": "Seattle/Tacoma",
+  "shipper": {
+   "name": "Stuttgart Praezision GmbH",
+   "country": "DE",
+   "address": "498 Stuttgart Industrial Zone, Stuttgart",
+   "phone": "+42-328-555-4058",
+   "registered_agent": "Stuttgart Corporate Services"
+  },
+  "consignee": {
+   "name": "Ironclad Industrial Supply Corp",
+   "country": "US",
+   "address": "5278 Commerce Dr, Houston TX",
+   "phone": "+1-890-555-9341",
+   "registered_agent": "Houston Agents LLC"
+  },
+  "hs_code": "8409.91",
+  "description": "Valves Automotive Engine",
+  "origin": "DE",
+  "transit": [],
+  "declared_value_usd": 223625.68,
+  "weight_kg": 16686.9,
+  "volume_m3": 11.63,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ },
+ {
+  "shipment_id": "ENT-2026-100103",
+  "filed": "2026-07-14",
+  "port_of_entry": "Houston",
+  "shipper": {
+   "name": "Guangzhou Playtime Toys Mfg",
+   "country": "CN",
+   "address": "445 Guangzhou Industrial Zone, Guangzhou",
+   "phone": "+36-757-555-3513",
+   "registered_agent": "Guangzhou Corporate Services"
+  },
+  "consignee": {
+   "name": "Lakeshore Toy Distributors Inc",
+   "country": "US",
+   "address": "633 Commerce Dr, Chicago IL",
+   "phone": "+1-963-555-6129",
+   "registered_agent": "Chicago Agents LLC"
+  },
+  "hs_code": "9503.00",
+  "description": "Puzzles Games Toys",
+  "origin": "CN",
+  "transit": [],
+  "declared_value_usd": 79563.2,
+  "weight_kg": 11429.0,
+  "volume_m3": 68.34,
+  "related_party": false,
+  "late_routing_change": false,
+  "end_use": "general resale"
+ }
+]

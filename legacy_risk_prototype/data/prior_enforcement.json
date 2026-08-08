@@ -1,0 +1,26 @@
+[
+ {
+  "entity": "Pacific Crest Imports LLC",
+  "category": "fraud",
+  "date": "2026-01-15",
+  "note": "Confirmed undervaluation, entry liquidated with penalties"
+ },
+ {
+  "entity": "Pacific Crest Imports LLC",
+  "category": "fraud",
+  "date": "2025-10-02",
+  "note": "Confirmed misclassification to lower duty rate"
+ },
+ {
+  "entity": "Andes Verde Export SAC",
+  "category": "drug",
+  "date": "2026-02-11",
+  "note": "Narcotics seizure at origin port, shipper implicated"
+ },
+ {
+  "entity": "Anadolu Metal Sanayi A.S.",
+  "category": "arms",
+  "date": "2024-08-20",
+  "note": "Unlicensed export of controlled machined components (TECS lookout)"
+ }
+]

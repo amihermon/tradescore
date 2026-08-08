@@ -1,0 +1,398 @@
+{
+ "Hangzhou Brightline Ceramics Co Ltd": {
+  "name": "Hangzhou Brightline Ceramics Co Ltd",
+  "country": "CN",
+  "address": "856 Hangzhou Industrial Zone, Hangzhou",
+  "phone": "+71-222-555-7179",
+  "registered_agent": "Hangzhou Corporate Services",
+  "incorporated": "2004-10-29",
+  "officers": [
+   "Officer N. Han"
+  ],
+  "est_annual_revenue_usd": 10300000
+ },
+ "Shenzhen Novapack Plastics Ltd": {
+  "name": "Shenzhen Novapack Plastics Ltd",
+  "country": "CN",
+  "address": "238 Shenzhen Industrial Zone, Shenzhen",
+  "phone": "+72-513-555-1393",
+  "registered_agent": "Shenzhen Corporate Services",
+  "incorporated": "2004-10-07",
+  "officers": [
+   "Officer G. She"
+  ],
+  "est_annual_revenue_usd": 32500000
+ },
+ "Qingdao Ironworks Fabrication Co": {
+  "name": "Qingdao Ironworks Fabrication Co",
+  "country": "CN",
+  "address": "354 Qingdao Industrial Zone, Qingdao",
+  "phone": "+25-942-555-7111",
+  "registered_agent": "Qingdao Corporate Services",
+  "incorporated": "2010-01-14",
+  "officers": [
+   "Officer U. Qin"
+  ],
+  "est_annual_revenue_usd": 9400000
+ },
+ "Guangzhou Playtime Toys Mfg": {
+  "name": "Guangzhou Playtime Toys Mfg",
+  "country": "CN",
+  "address": "445 Guangzhou Industrial Zone, Guangzhou",
+  "phone": "+36-757-555-3513",
+  "registered_agent": "Guangzhou Corporate Services",
+  "incorporated": "2015-05-23",
+  "officers": [
+   "Officer J. Gua"
+  ],
+  "est_annual_revenue_usd": 33200000
+ },
+ "Saigon Garment Export JSC": {
+  "name": "Saigon Garment Export JSC",
+  "country": "VN",
+  "address": "107 Ho Chi Minh City Industrial Zone, Ho Chi Minh City",
+  "phone": "+85-720-555-1716",
+  "registered_agent": "Ho Chi Minh City Corporate Services",
+  "incorporated": "2017-10-09",
+  "officers": [
+   "Officer I. Ho "
+  ],
+  "est_annual_revenue_usd": 16300000
+ },
+ "Hanoi Woodcraft Furniture Co": {
+  "name": "Hanoi Woodcraft Furniture Co",
+  "country": "VN",
+  "address": "422 Hanoi Industrial Zone, Hanoi",
+  "phone": "+7-923-555-2228",
+  "registered_agent": "Hanoi Corporate Services",
+  "incorporated": "2005-04-22",
+  "officers": [
+   "Officer L. Han"
+  ],
+  "est_annual_revenue_usd": 26600000
+ },
+ "Dhaka Knitwear Collective Ltd": {
+  "name": "Dhaka Knitwear Collective Ltd",
+  "country": "BD",
+  "address": "871 Dhaka Industrial Zone, Dhaka",
+  "phone": "+74-310-555-2917",
+  "registered_agent": "Dhaka Corporate Services",
+  "incorporated": "2007-09-29",
+  "officers": [
+   "Officer J. Dha"
+  ],
+  "est_annual_revenue_usd": 12400000
+ },
+ "Andes Verde Export SAC": {
+  "name": "Andes Verde Export SAC",
+  "country": "PE",
+  "address": "445 Lima Industrial Zone, Lima",
+  "phone": "+79-856-555-2727",
+  "registered_agent": "Lima Corporate Services",
+  "incorporated": "2011-11-10",
+  "officers": [
+   "Officer Q. Lim"
+  ],
+  "est_annual_revenue_usd": 9400000
+ },
+ "Cafetales del Eje S.A.S.": {
+  "name": "Cafetales del Eje S.A.S.",
+  "country": "CO",
+  "address": "905 Medellin Industrial Zone, Medellin",
+  "phone": "+36-890-555-8070",
+  "registered_agent": "Medellin Corporate Services",
+  "incorporated": "2025-02-03",
+  "officers": [
+   "Officer T. Med"
+  ],
+  "est_annual_revenue_usd": 19600000
+ },
+ "Bananera Costa Dorada S.A.": {
+  "name": "Bananera Costa Dorada S.A.",
+  "country": "EC",
+  "address": "563 Guayaquil Industrial Zone, Guayaquil",
+  "phone": "+3-900-555-6371",
+  "registered_agent": "Guayaquil Corporate Services",
+  "incorporated": "2021-06-17",
+  "officers": [
+   "Officer E. Gua"
+  ],
+  "est_annual_revenue_usd": 5700000
+ },
+ "Frutas del Istmo S.A.": {
+  "name": "Frutas del Istmo S.A.",
+  "country": "GT",
+  "address": "835 Guatemala City Industrial Zone, Guatemala City",
+  "phone": "+21-927-555-2998",
+  "registered_agent": "Guatemala City Corporate Services",
+  "incorporated": "2023-07-03",
+  "officers": [
+   "Officer Q. Gua"
+  ],
+  "est_annual_revenue_usd": 18000000
+ },
+ "Stuttgart Praezision GmbH": {
+  "name": "Stuttgart Praezision GmbH",
+  "country": "DE",
+  "address": "498 Stuttgart Industrial Zone, Stuttgart",
+  "phone": "+42-328-555-4058",
+  "registered_agent": "Stuttgart Corporate Services",
+  "incorporated": "2022-11-12",
+  "officers": [
+   "Officer K. Stu"
+  ],
+  "est_annual_revenue_usd": 24000000
+ },
+ "Officine Meccaniche Tarano SpA": {
+  "name": "Officine Meccaniche Tarano SpA",
+  "country": "IT",
+  "address": "501 Brescia Industrial Zone, Brescia",
+  "phone": "+85-234-555-3185",
+  "registered_agent": "Brescia Corporate Services",
+  "incorporated": "2025-04-15",
+  "officers": [
+   "Officer N. Bre"
+  ],
+  "est_annual_revenue_usd": 39900000
+ },
+ "Anadolu Metal Sanayi A.S.": {
+  "name": "Anadolu Metal Sanayi A.S.",
+  "country": "TR",
+  "address": "448 Konya Industrial Zone, Konya",
+  "phone": "+82-919-555-1838",
+  "registered_agent": "Konya Corporate Services",
+  "incorporated": "2012-05-15",
+  "officers": [
+   "Officer T. Kon"
+  ],
+  "est_annual_revenue_usd": 13800000
+ },
+ "Monterrey Autopartes SA de CV": {
+  "name": "Monterrey Autopartes SA de CV",
+  "country": "MX",
+  "address": "258 Monterrey Industrial Zone, Monterrey",
+  "phone": "+14-643-555-6538",
+  "registered_agent": "Monterrey Corporate Services",
+  "incorporated": "2022-01-07",
+  "officers": [
+   "Officer D. Mon"
+  ],
+  "est_annual_revenue_usd": 39100000
+ },
+ "Cebu Optics Manufacturing Inc": {
+  "name": "Cebu Optics Manufacturing Inc",
+  "country": "PH",
+  "address": "241 Cebu Industrial Zone, Cebu",
+  "phone": "+43-406-555-6218",
+  "registered_agent": "Cebu Corporate Services",
+  "incorporated": "2009-11-13",
+  "officers": [
+   "Officer K. Ceb"
+  ],
+  "est_annual_revenue_usd": 4900000
+ },
+ "Meridian Optics Trading": {
+  "name": "Meridian Optics Trading",
+  "country": "AE",
+  "address": "557 Dubai Industrial Zone, Dubai",
+  "phone": "+61-572-555-9988",
+  "registered_agent": "Dubai Corporate Services",
+  "incorporated": "2026-04-20",
+  "officers": [
+   "Officer F. Dub"
+  ],
+  "est_annual_revenue_usd": 120000
+ },
+ "Puerto Sol Logistics S.A.": {
+  "name": "Puerto Sol Logistics S.A.",
+  "country": "PA",
+  "address": "345 Colon Industrial Zone, Colon",
+  "phone": "+74-930-555-4672",
+  "registered_agent": "Colon Corporate Services",
+  "incorporated": "2011-11-25",
+  "officers": [
+   "Officer L. Col"
+  ],
+  "est_annual_revenue_usd": 22700000
+ },
+ "Pacific Home Surfaces Inc": {
+  "name": "Pacific Home Surfaces Inc",
+  "country": "US",
+  "address": "6707 Commerce Dr, Anaheim CA",
+  "phone": "+1-871-555-1475",
+  "registered_agent": "Anaheim Agents LLC",
+  "incorporated": "2011-09-09",
+  "officers": [
+   "Officer I. Ana"
+  ],
+  "est_annual_revenue_usd": 17900000
+ },
+ "Eastline Apparel Group LLC": {
+  "name": "Eastline Apparel Group LLC",
+  "country": "US",
+  "address": "8548 Commerce Dr, Newark NJ",
+  "phone": "+1-842-555-5796",
+  "registered_agent": "Newark Agents LLC",
+  "incorporated": "2004-02-02",
+  "officers": [
+   "Officer C. New"
+  ],
+  "est_annual_revenue_usd": 55300000
+ },
+ "Lakeshore Toy Distributors Inc": {
+  "name": "Lakeshore Toy Distributors Inc",
+  "country": "US",
+  "address": "633 Commerce Dr, Chicago IL",
+  "phone": "+1-963-555-6129",
+  "registered_agent": "Chicago Agents LLC",
+  "incorporated": "2007-10-05",
+  "officers": [
+   "Officer A. Chi"
+  ],
+  "est_annual_revenue_usd": 47400000
+ },
+ "Bluegrass Beverage Imports LLC": {
+  "name": "Bluegrass Beverage Imports LLC",
+  "country": "US",
+  "address": "2023 Commerce Dr, Louisville KY",
+  "phone": "+1-622-555-9692",
+  "registered_agent": "Louisville Agents LLC",
+  "incorporated": "2007-05-04",
+  "officers": [
+   "Officer A. Lou"
+  ],
+  "est_annual_revenue_usd": 5100000
+ },
+ "Summit Peak Outdoor Co": {
+  "name": "Summit Peak Outdoor Co",
+  "country": "US",
+  "address": "7732 Commerce Dr, Denver CO",
+  "phone": "+1-835-555-9634",
+  "registered_agent": "Denver Agents LLC",
+  "incorporated": "2005-10-30",
+  "officers": [
+   "Officer U. Den"
+  ],
+  "est_annual_revenue_usd": 50300000
+ },
+ "Harbor Coffee Roasters Inc": {
+  "name": "Harbor Coffee Roasters Inc",
+  "country": "US",
+  "address": "2717 Commerce Dr, Oakland CA",
+  "phone": "+1-643-555-7842",
+  "registered_agent": "Oakland Agents LLC",
+  "incorporated": "2019-11-26",
+  "officers": [
+   "Officer N. Oak"
+  ],
+  "est_annual_revenue_usd": 18000000
+ },
+ "Tri-State Produce Partners LLC": {
+  "name": "Tri-State Produce Partners LLC",
+  "country": "US",
+  "address": "1385 Commerce Dr, Elizabeth NJ",
+  "phone": "+1-774-555-1055",
+  "registered_agent": "Elizabeth Agents LLC",
+  "incorporated": "2012-11-13",
+  "officers": [
+   "Officer A. Eli"
+  ],
+  "est_annual_revenue_usd": 27400000
+ },
+ "Ironclad Industrial Supply Corp": {
+  "name": "Ironclad Industrial Supply Corp",
+  "country": "US",
+  "address": "5278 Commerce Dr, Houston TX",
+  "phone": "+1-890-555-9341",
+  "registered_agent": "Houston Agents LLC",
+  "incorporated": "2006-03-28",
+  "officers": [
+   "Officer R. Hou"
+  ],
+  "est_annual_revenue_usd": 16800000
+ },
+ "Blue Ridge Sporting Arms Inc": {
+  "name": "Blue Ridge Sporting Arms Inc",
+  "country": "US",
+  "address": "1010 Commerce Dr, Roanoke VA",
+  "phone": "+1-292-555-7169",
+  "registered_agent": "Roanoke Agents LLC",
+  "incorporated": "2023-06-25",
+  "officers": [
+   "Officer P. Roa"
+  ],
+  "est_annual_revenue_usd": 62400000
+ },
+ "Great Lakes Defense Supply LLC": {
+  "name": "Great Lakes Defense Supply LLC",
+  "country": "US",
+  "address": "8892 Commerce Dr, Erie PA",
+  "phone": "+1-212-555-9314",
+  "registered_agent": "Erie Agents LLC",
+  "incorporated": "2008-01-24",
+  "officers": [
+   "Officer J. Eri"
+  ],
+  "est_annual_revenue_usd": 41000000
+ },
+ "Castellan Furniture Works Inc": {
+  "name": "Castellan Furniture Works Inc",
+  "country": "US",
+  "address": "619 Commerce Dr, High Point NC",
+  "phone": "+1-937-555-9071",
+  "registered_agent": "High Agents LLC",
+  "incorporated": "2016-07-21",
+  "officers": [
+   "Officer G. Hig"
+  ],
+  "est_annual_revenue_usd": 12600000
+ },
+ "Velo City Electronics LLC": {
+  "name": "Velo City Electronics LLC",
+  "country": "US",
+  "address": "500 Commerce Dr, Austin TX",
+  "phone": "+1-256-555-8859",
+  "registered_agent": "Austin Agents LLC",
+  "incorporated": "2018-05-13",
+  "officers": [
+   "Officer O. Aus"
+  ],
+  "est_annual_revenue_usd": 31600000
+ },
+ "Pacific Crest Imports LLC": {
+  "name": "Pacific Crest Imports LLC",
+  "country": "US",
+  "address": "4410 Harbor Blvd Ste 220, Long Beach CA 90805",
+  "phone": "+1-562-555-0144",
+  "registered_agent": "Registered Agents of California Inc",
+  "incorporated": "2026-05-10",
+  "officers": [
+   "D. Okafor"
+  ],
+  "est_annual_revenue_usd": 300000
+ },
+ "PC Imports Group LLC": {
+  "name": "PC Imports Group LLC",
+  "country": "US",
+  "address": "4410 Harbor Blvd Ste 220, Long Beach CA 90805",
+  "phone": "+1-562-555-0144",
+  "registered_agent": "Registered Agents of California Inc",
+  "incorporated": "2026-02-27",
+  "officers": [
+   "D. Okafor"
+  ],
+  "est_annual_revenue_usd": 400000
+ },
+ "Crestline Trade Partners LLC": {
+  "name": "Crestline Trade Partners LLC",
+  "country": "US",
+  "address": "4410 Harbor Blvd Ste 220, Long Beach CA 90805",
+  "phone": "+1-562-555-0144",
+  "registered_agent": "Registered Agents of California Inc",
+  "incorporated": "2026-05-21",
+  "officers": [
+   "D. Okafor"
+  ],
+  "est_annual_revenue_usd": 200000
+ }
+}
